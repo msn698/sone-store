@@ -7,3 +7,7 @@ next-env.d.ts
 renders-raw/
 assets-src/
 .claude/
+
+# env files (never commit secrets)
+.env*
+!.env.example
